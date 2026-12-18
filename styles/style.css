@@ -16,7 +16,7 @@ html {
   color: #fff;
   font-family: 'Fira Sans Condensed', sans-serif;
   font-size: 18px;
-  background-color: #1b1919; 
+  background-color: #1b1919;
   inline-size: 1200px;
   block-size: 100%;
 }
@@ -58,7 +58,7 @@ ol {
   flex-direction: row;
   justify-content: center;
   align-items: flex-end;
-  gap: 30px; 
+  gap: 30px;
   width: 1140px;
 }
 
@@ -293,11 +293,9 @@ ol {
 }
 
 .content__video-card-title {
-
   display: -webkit-box;
-
   margin-bottom: 6px;
-  overflow: hidden; 
+  overflow: hidden;
   overflow-wrap: anywhere;
   font-family: 'Oswald';
   font-weight: 700;
